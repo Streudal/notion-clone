@@ -1,0 +1,52 @@
+/* Mobile-first responsive design additions */
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+  
+  .bn-editor {
+    font-size: 14px;
+    padding: 1rem;
+  }
+  
+  .ProseMirror {
+    padding: 1rem 0;
+  }
+  
+  .ProseMirror h1 {
+    @apply text-2xl mb-4;
+  }
+  
+  .ProseMirror h2 {
+    @apply text-xl mb-3;
+  }
+  
+  .ProseMirror h3 {
+    @apply text-lg mb-2;
+  }
+  
+  .presence-avatar {
+    @apply w-6 h-6 text-xs;
+  }
+}
+
+/* Mobile responsive utilities */
+@media (max-width: 1024px) {
+  .desktop-only {
+    display: none !important;
+  }
+}
+
+@media (min-width: 1025px) {
+  .mobile-only {
+    display: none !important;
+  }
+}
+
+/* Touch-friendly buttons on mobile */
+@media (max-width: 768px) {
+  button, .touchable {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
